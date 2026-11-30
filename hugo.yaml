@@ -1,0 +1,43 @@
+
+baseURL: "https://你的用户名.github.io/"
+languageCode: "zh-cn"
+title: "我的个人博客"
+theme: "PaperMod"
+
+enableRobotsTXT: true
+
+defaultContentLanguage: zh
+hasCJKLanguage: true
+
+pagination:
+  pagerSize: 10
+
+params:
+  env: production
+  description: "记录技术、生活与思考"
+  author: "博主"
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: true
+
+menu:
+  main:
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 10
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 20
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
