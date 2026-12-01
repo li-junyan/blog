@@ -12,6 +12,9 @@ hasCJKLanguage: true
 pagination:
   pagerSize: 10
 
+mainSections:
+  - posts
+
 params:
   env: production
   description: "记录技术、生活与思考"
