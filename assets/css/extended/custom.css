@@ -1,0 +1,23 @@
+:root {
+    /* 正文宽度：随屏幕变化，最大 1280px */
+    --main-width: min(1280px, calc(100vw - var(--gap) - var(--gap)));
+
+    /* 导航栏宽度 */
+    --nav-width: min(1280px, calc(100vw - var(--gap) - var(--gap)));
+}
+
+/* 正文排版 */
+.post-content {
+    line-height: 1.8;
+}
+
+/* 图片自适应 */
+.post-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 代码块横向滚动 */
+.post-content pre {
+    overflow-x: auto;
+}
