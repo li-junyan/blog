@@ -27,6 +27,22 @@ params:
   ShowCodeCopyButtons: true
   ShowToc: true
   TocOpen: true
+  math: true
+
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - - '\['
+              - '\]'
+            - - '$$'
+              - '$$'
+          inline:
+            - - '\('
+              - '\)'
 
 menu:
   main:
